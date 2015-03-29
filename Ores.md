@@ -20,7 +20,7 @@
 | Bitumen | Common | Overworld | Metallurgy 3 |
 | Bombastium | Epic | Overworld |  |
 | Byzantium | Uncommon | Nether |  |
-| Caesiumflankolithicmixialubidiumrixidixidexidoxidroxide | Forbidden | The End |  |
+| Caesium...droxide | Forbidden | The End |  |
 | Capitalium | Illusive | Overworld |  |
 | Capsidium | Common | Nether |  |
 | Carmot | Rare | Overworld | Metallurgy 3 |

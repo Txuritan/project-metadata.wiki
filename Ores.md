@@ -51,13 +51,13 @@
 | Enderium |  |  |  |
 | Endurium |  |  |  |
 | Essence |  |  |  |
-| Etherium |  |  |  |
-| Explodium |  |  |  |
-| Faidon |  |  |  |
-| Feldspar |  |  |  |
-| Feminium |  |  |  |
+| Etherium | Common | The End |  |
+| Explodium | Common | Nether |  |
+| Faidon | Common | The End |  |
+| Feldspar | Common | Nether |  |
+| Feminium | Common | The End |  |
 | Flourite | Uncommon | Overworld | ReactorCraft |
-| Flowtonium |  |  |  |
+| Flowtonium | Common | Nether |  |
 | Frozen carbonit |  |  |  |
 | Fulgarator |  |  |  |
 | Galvorn |  |  |  |
@@ -67,11 +67,11 @@
 | Gundanium |  |  |  |
 | Handwavium |  |  |  |
 | Heartstone |  |  |  |
-| Hellion |  |  |  |
+| Hellion | Common | Nether |  |
 | Hex |  |  |  |
 | Ignatius | Rare | Nether | Metallurgy 3 |
 | Illyrion |  |  |  |
-| Imulsium |  |  |  |
+| Imulsium | Common | The End |  |
 | Infuscolium | Rare | The End | Metallurgy 3 |
 | Invar |  |  |  |
 | Isogen |  |  |  |
@@ -84,15 +84,15 @@
 | Laconia |  |  |  |
 | Lead | Common | Overworld | Factorization, IndustrialCraft 2, MTech, Terraria, Thermal Expansion |
 | Lemurite | Rare | Nether | Metallurgy 3 |
-| Lux |  |  |  |
+| Lux | Common | Overworld |  |
 | Macharium |  |  |  |
-| Magicite |  |  |  |
+| Magicite | Common | Overworld |  |
 | Magnesium | Common | Overworld | Metallurgy 3 |
 | Malachite |  |  |  |
 | Manganese  | Common | Nether | LabStuff, Metallurgy 3 |
 | Mangnite | Mythical | Overworld | Skyrim |
 | Marsarite |  |  |  |
-| Mecha |  |  |  |
+| Mecha | Common | Overworld |  |
 | Megacyte |  |  |  |
 | Meowium |  |  |  |
 | Metatron |  |  |  |
@@ -100,12 +100,12 @@
 | Midasium | Rare | Nether | Metallurgy 3 |
 | Mithril | Rare | Overworld | Metallurgy 3, SimpleOres, Terraria |
 | Mizzium |  |  |  |
-| Moonsilver |  |  |  |
+| Moonsilver | Common | Nether |  |
 | Moonstone | Rare | Overworld | Skyrim |
 | Morphite |  |  |  |
 | Naquadah | Ultimate | Overworld | Stargate |
-| Necrodermis |  |  |  |
-| Necrogen |  |  |  |
+| Necrodermis | Common | Nether |  |
+| Necrogen | Common | Nether |  |
 | Necronium |  |  |  |
 | Neoteutonium |  |  |  |
 | Nickel | Common | Overworld |  |
@@ -118,7 +118,7 @@
 | Onnesium |  |  |  |
 | Onyx | Uncommon | Overworld | SimpleOres  |
 | Orichalcum | Rare | Overworld | Metallurgy 3, Skyrim, Terraria |
-| Orpiment |  |  |  |
+| Orpiment | Common | Nether |  |
 | Osmium | Rare | Overworld | Mekanism |
 | Ourclase | Rare | Overworld | Metallurgy 3 |
 | Oxyale |  |  |  |
@@ -132,8 +132,8 @@
 | Primium |  |  |  |
 | Promtheum | Rare | Overworld | Metallurgy 3  |
 | Protonine |  |  |  |
-| Psitarium |  |  |  |
-| Pyerite |  |  |  |
+| Psitarium | Common | The End |  |
+| Pyerite | Common | The End |  |
 | Pyreal |  |  |  |
 | Pyrite | Rare | Overworld |  |
 | Realgar |  |  |  |
@@ -150,11 +150,11 @@
 | Scrith |  |  |  |
 | Selthium |  |  |  |
 | Shadow Iron [Not Added] |  |  | Metallurgy 3 |
-| Shale |  |  |  |
+| Shale | Common | Nether |  |
 | Silicon | Common | Overworld | Galacticraft |
 | Silver | Uncommon | Overworld | Factorization, Metallurgy 3, MTech, Terraria, Thermal Expansion, ReactorCraft, Skyrim |
-| Sinisite |  |  |  |
-| Slate |  |  |  |
+| Sinisite | Common | Nether |  |
+| Slate | Common | Nether |  |
 | Slood |  |  |  |
 | Smitherene |  |  |  |
 | Soulsteel | Forbidden | Nether |  |
@@ -163,14 +163,14 @@
 | Spinal |  |  |  |
 | Starmetal |  |  |  |
 | Stupidium |  |  |  |
-| Stygium |  |  |  |
+| Stygium | Common | The End |  |
 | Sulfur | Uncommon | Nether | ICBM, Metallurgy 3, Railcraft |
 | Sunstone | Rare | Overworld | Minestrappolation |
 | Thaumium |  |  |  |
 | Therium |  |  |  |
 | Thiotimoline |  |  |  |
 | Thorium |  |  |  |
-| Thyrium |  |  |  |
+| Thyrium | Common | The End |  |
 | Tin | Common | Overworld | Forestry, Galacticraft, IndustrialCraft 2, Mekanism, Metallurgy 3, Minestrappolation, MTech, Terraria, Thermal Expansion, Tinker's Construct, UE |
 | Titanium | Uncommon | Overworld | Terraria |
 | Trilithiu |  |  |  |
@@ -190,12 +190,12 @@
 | Vulcanite | Rare | Nether | Metallurgy 3 |
 | Vyroxeres | Rare | Nether | Metallurgy 3 |
 | Warpstone |  |  |  |
-| Wellstone |  |  |  |
+| Wellstone | Common | The End |  |
 | X | Uncommon | The End |  |
-| Xentronium |  |  |  |
+| Xentronium | Common | Nether |  |
 | Yellowrite |  |  |  |
-| Yuanon |  |  |  |
-| Zexonite |  |  |  |
+| Yuanon | Common | Nether |  |
+| Zexonite | Common | Nether |  |
 | Zfylud Crystal |  |  |  |
 | Zinc | Common | Overworld |  |
 | Zinic |  |  |  |

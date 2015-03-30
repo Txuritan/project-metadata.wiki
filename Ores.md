@@ -103,7 +103,7 @@
 | Moonsilver |  |  |  |
 | Moonstone | Rare | Overworld | Skyrim |
 | Morphite |  |  |  |
-| Naquadah | Ultimate | Overworld |  |
+| Naquadah | Ultimate | Overworld | Stargate |
 | Necrodermis |  |  |  |
 | Necrogen |  |  |  |
 | Necronium |  |  |  |
